@@ -57,9 +57,9 @@ export const services = [
   },
   {
     slug: "ai-governance-risk-system-safety",
-    title: "AI Governance, Risk & System Safety",
-    short: "Practical support for safer AI adoption and governance readiness.",
-    what: "Help businesses take practical first steps towards safer AI adoption through structured risk assessments, data flow reviews, AI workflow safety assessments, and governance readiness support.",
+    title: "Cybersecurity, AI Governance & Risk",
+    short: "Practical cybersecurity assessments, ISO readiness, and AI governance.",
+    what: "Practical cybersecurity assessments, ISO compliance readiness, and AI governance frameworks that keep your business systems secure and audit-ready.",
     who: "Businesses taking practical first steps towards safer AI adoption.",
     outcome: "A structured view of AI-related risks and governance-readiness next steps.",
     benefits: [

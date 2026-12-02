@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { ArrowUpRight, Mail, Phone, MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { ContactDialog } from "@/components/ContactDialog";
@@ -6,8 +6,12 @@ import logo from "@/assets/cognosy-logo-updated.png";
 
 import { services } from "@/data/services";
 
-export const Footer = () => (
-  <footer className="relative mt-32 border-t hairline overflow-hidden">
+export const Footer = () => {
+  const location = useLocation();
+  const internshipsHref = location.pathname === "/" ? "#internships" : "/#internships";
+
+  return (
+    <footer className="relative mt-32 border-t hairline overflow-hidden">
     <div className="pointer-events-none absolute inset-x-0 -top-40 h-80 bg-hero-glow opacity-40" aria-hidden="true" />
 
     <div className="relative max-w-7xl mx-auto px-6 lg:px-8 pt-20 pb-12 grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-8">
@@ -67,6 +71,7 @@ export const Footer = () => (
           <li><Link to="/services" className="hover:text-foreground transition-colors">Services</Link></li>
           <li><Link to="/about" className="hover:text-foreground transition-colors">About</Link></li>
           <li><Link to="/contact" className="hover:text-foreground transition-colors">Contact</Link></li>
+          <li><a href={internshipsHref} className="hover:text-foreground transition-colors">Internships</a></li>
           <li>
             <a
               href="https://academy.cognosy.com"
@@ -99,4 +104,5 @@ export const Footer = () => (
       </div>
     </div>
   </footer>
-);
+  );
+};

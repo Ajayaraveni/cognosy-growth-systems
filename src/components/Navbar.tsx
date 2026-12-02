@@ -22,6 +22,7 @@ export const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const location = useLocation();
+  const internshipsHref = location.pathname === "/" ? "#internships" : "/#internships";
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8);
@@ -76,6 +77,12 @@ export const Navbar = () => {
                 )}
               </NavLink>
             ))}
+            <a
+              href={internshipsHref}
+              className="relative px-4 py-2 text-sm font-medium rounded-lg transition-colors text-muted-foreground hover:text-foreground"
+            >
+              Internships
+            </a>
           </div>
 
           <div className="hidden md:flex items-center gap-3">
@@ -123,6 +130,13 @@ export const Navbar = () => {
                 {l.label}
               </NavLink>
             ))}
+            <a
+              href={internshipsHref}
+              onClick={() => setOpen(false)}
+              className="px-3 py-2.5 text-sm rounded-lg text-muted-foreground"
+            >
+              Internships
+            </a>
             <div className="flex items-center justify-between px-3 pt-3 mt-2 border-t hairline">
               <div className="flex items-center gap-1">
                 {socials.map(({ href, label, Icon }) => (

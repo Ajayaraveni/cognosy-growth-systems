@@ -12,6 +12,7 @@ import { ContactDialog } from "@/components/ContactDialog";
 import { HeroOrbit } from "@/components/HeroOrbit";
 import { Testimonials } from "@/components/Testimonials";
 import { services } from "@/data/services";
+import pecbBadge from "@/assets/pecb-authorized-partner.png.asset.json";
 
 const iconMap: Record<string, any> = {
   "ai-automation": Workflow,
@@ -320,6 +321,56 @@ const Index = () => {
           </a>
         </div>
       </Section>
+
+      {/* INTERNSHIPS */}
+      <section id="internships" className="max-w-7xl mx-auto px-6 lg:px-8 py-24 md:py-32 scroll-mt-28">
+        <div className="mx-auto max-w-3xl text-center">
+          <div className="mb-8 flex flex-col items-center">
+            <img
+              src={pecbBadge.url}
+              alt="PECB Authorized Partner badge"
+              className="h-20 w-auto object-contain"
+              onError={(event) => {
+                if (event.currentTarget.getAttribute("src") === pecbBadge.url) {
+                  event.currentTarget.src = "/pecb-authorized-partner-fallback.png";
+                }
+              }}
+            />
+            <span className="mt-2 text-[11px] uppercase tracking-[0.18em] text-muted-foreground">
+              Authorized PECB Partner
+            </span>
+          </div>
+          <h2 className="font-display text-3xl md:text-5xl font-semibold tracking-tight">
+            AICTE-Aligned Virtual Internships
+          </h2>
+          <p className="mt-5 text-muted-foreground leading-relaxed">
+            Gain hands-on industry exposure working alongside our engineering and consulting team on live projects. All internships are 100% remote with zero registration or training fees (₹0).
+          </p>
+        </div>
+
+        <div className="mt-10 grid gap-5 md:grid-cols-2">
+          <div className="grad-border glass p-7 md:p-8">
+            <h3 className="font-display text-xl md:text-2xl font-semibold">Cybersecurity &amp; Risk Compliance</h3>
+            <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
+              Assist with vulnerability assessments, ISO 27001/42001 documentation, and security audits.
+            </p>
+          </div>
+          <div className="grad-border glass p-7 md:p-8">
+            <h3 className="font-display text-xl md:text-2xl font-semibold">AI Workflow Automation &amp; RAG</h3>
+            <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
+              Build practical AI agents, automated business workflows, and retrieval-augmented knowledge systems.
+            </p>
+          </div>
+        </div>
+
+        <div className="mt-8 flex justify-center">
+          <Button asChild variant="hero" size="lg" className="rounded-full">
+            <a href="https://forms.gle" target="_blank" rel="noopener noreferrer">
+              Apply for Internship <ArrowRight />
+            </a>
+          </Button>
+        </div>
+      </section>
     </Layout>
   );
 };
