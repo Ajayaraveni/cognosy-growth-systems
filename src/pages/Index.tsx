@@ -353,7 +353,7 @@ const Index = () => {
             Internship Opportunities
           </h2>
           <p className="mt-5 text-muted-foreground leading-relaxed">
-            Gain hands-on industry exposure working alongside our engineering and consulting team on live projects. All internships are 100% remote with zero registration or training fees (₹0).
+            Gain hands-on industry exposure working alongside our engineering and consulting team on live projects.
           </p>
         </div>
 
@@ -365,16 +365,16 @@ const Index = () => {
             </p>
           </div>
           <div className="grad-border glass p-7 md:p-8">
-            <h3 className="font-display text-xl md:text-2xl font-semibold">AI Workflow Automation &amp; RAG</h3>
+            <h3 className="font-display text-xl md:text-2xl font-semibold">Applied AI &amp; Software Development</h3>
             <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
-              Build practical AI agents, automated business workflows, and retrieval-augmented knowledge systems.
+              Design, build, and test practical AI-powered web applications, APIs, and internal tools.
             </p>
           </div>
         </div>
 
         <div className="mt-8 flex justify-center">
           <Button asChild variant="hero" size="lg" className="rounded-full">
-            <a href="https://forms.gle" target="_blank" rel="noopener noreferrer">
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSeUjSftYZZNPwVNc0EnE_BXXlsTl5V7KcbcJSgwY62T-f0Wpg/viewform?usp=dialog" target="_blank" rel="noopener noreferrer">
               Apply for Internship <ArrowRight />
             </a>
           </Button>
