@@ -322,10 +322,13 @@ const Index = () => {
         </div>
       </Section>
 
-      {/* INTERNSHIPS */}
-      <section id="internships" className="max-w-7xl mx-auto px-6 lg:px-8 py-24 md:py-32 scroll-mt-28">
+      {/* ACCREDITATIONS & PARTNERSHIPS */}
+      <section className="max-w-7xl mx-auto px-6 lg:px-8 pt-12 pb-4">
         <div className="mx-auto max-w-3xl text-center">
-          <div className="mb-8 flex flex-col items-center">
+          <h2 className="font-display text-2xl md:text-3xl font-semibold tracking-tight">
+            Accreditations &amp; Partnerships
+          </h2>
+          <div className="mt-8 flex flex-col items-center">
             <img
               src={pecbBadge.url}
               alt="PECB Authorized Partner badge"
@@ -340,8 +343,14 @@ const Index = () => {
               Authorized PECB Partner
             </span>
           </div>
+        </div>
+      </section>
+
+      {/* INTERNSHIPS */}
+      <section id="internships" className="max-w-7xl mx-auto px-6 lg:px-8 py-24 md:py-32 scroll-mt-28">
+        <div className="mx-auto max-w-3xl text-center">
           <h2 className="font-display text-3xl md:text-5xl font-semibold tracking-tight">
-            AICTE-Aligned Virtual Internships
+            Internship Opportunities
           </h2>
           <p className="mt-5 text-muted-foreground leading-relaxed">
             Gain hands-on industry exposure working alongside our engineering and consulting team on live projects. All internships are 100% remote with zero registration or training fees (₹0).
